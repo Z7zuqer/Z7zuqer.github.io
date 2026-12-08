@@ -160,7 +160,7 @@ a:hover { text-decoration: underline; }
 .news-section h3 { padding-bottom: 10px; margin-bottom: 15px; border-bottom: 2px solid #f0f0f0; font-size: 1.3rem; }
 .news-list { padding: 0 !important; list-style: none; }
 .news-item { display: flex; align-items: baseline; gap: 15px; margin-bottom: 12px; font-size: .95rem; }
-.news-date { min-width: 90px; color: #0066cc; font-size: .9rem; font-weight: 600; }
+.news-date { min-width: 90px; flex-shrink: 0; white-space: nowrap; color: #0066cc; font-size: .9rem; font-weight: 600; }
 .hiring-box { padding: 15px; margin-top: 30px; border-left: 4px solid #dc3545; background: #fff8f8; color: #c0392b; font-weight: 600; }
 
 footer { padding: 25px 0 10px; color: #888; font-size: .9rem; text-align: center; }
